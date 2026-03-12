@@ -1,0 +1,15 @@
+26-03-11.22:40:03.823 [main            ] INFO  Application            - Starting Application using Java 17.0.18 with PID 720 (C:\Users\Administrator\IdeaProjects\ai-agent-scaffold\ai-agent-scaffold-app\target\classes started by Administrator in C:\Users\Administrator\IdeaProjects\ai-agent-scaffold)
+26-03-11.22:40:03.825 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+26-03-11.22:40:04.654 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[org.example]' package. Please check your configuration.
+26-03-11.22:40:05.086 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port 8091 (http)
+26-03-11.22:40:05.102 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8091"]
+26-03-11.22:40:05.104 [main            ] INFO  StandardService        - Starting service [Tomcat]
+26-03-11.22:40:05.104 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/10.1.36]
+26-03-11.22:40:05.175 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+26-03-11.22:40:05.175 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1304 ms
+26-03-11.22:40:05.364 [main            ] INFO  OptionalValidatorFactoryBean - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+26-03-11.22:40:05.788 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8091"]
+26-03-11.22:40:05.806 [main            ] INFO  TomcatWebServer        - Tomcat started on port 8091 (http) with context path '/'
+26-03-11.22:40:05.814 [main            ] INFO  Application            - Started Application in 3.034 seconds (process running for 4.122)
+26-03-11.22:40:14.568 [SpringApplicationShutdownHook] INFO  GracefulShutdown       - Commencing graceful shutdown. Waiting for active requests to complete
+26-03-11.22:40:14.614 [tomcat-shutdown ] INFO  GracefulShutdown       - Graceful shutdown complete
